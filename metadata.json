@@ -1,0 +1,9 @@
+{
+  "name": "Smart AI Map",
+  "description": "A powerful text generation and analysis tool powered by Gemini 3 Flash, featuring chat, summarization, and sentiment analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
